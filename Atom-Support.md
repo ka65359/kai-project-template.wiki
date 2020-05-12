@@ -59,3 +59,20 @@ To enable spell checking in markdown files:
 * Show the Git tab with **Packages > GitHub > Toggle Git Tab**.
     * From the Git tab, you can manage the staged changes, commit, fetch, pull, create a branch, switch to an existing local branch.
     * To delete a local branch, enter the [git commands to delete a local branch](https://github.ibm.com/fci/wiki/wiki/Git-Command-Line#deleting-a-local-branch).
+
+---
+
+### Useful packages for Atom IDE:
+To install Atom packages go to: edit > preferences > install and search for the package you want to install.
+
+| Package | Purpose |
+| --- | --- |
+| atom-beautify | Makes the code formatted beautifully and keeps it consistant |
+| autocomplete-modules | Autocomplete for require/import statements |
+| file-icons | Adds file icons |
+| highlight-selected | Highlights occurrences of selected word |
+| language-babel | Language grammar for JavaScript ES201x, React JSX, Flow and GraphQL Grammar |
+| pigments | Color codes show directly in the code |
+| linter | A base linter (syntax checker) |
+| linter-eslint | Lint JavaScript on the fly (our project adds Babel support) |
+| platformio-ide-terminal | Terminal(s) inside Atom |
